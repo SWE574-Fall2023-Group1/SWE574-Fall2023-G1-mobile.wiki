@@ -13,5 +13,6 @@
 ![Screenshot 2023-10-22 at 19 10 04](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/assets/93736051/dc5ae493-9c25-41a4-b979-fb94fd78dd05)
 
 ## Homepage
+<img width="399" alt="Screenshot 2023-10-28 at 23 30 52" src="https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/assets/93736051/aecf6394-5663-4fab-bf25-3cc8ebff1442">
 
-![Screenshot 2023-10-22 at 19 12 04](https://github.com/SWE574-Fall2023-Group1/SWE574-Fall2023-G1-mobile/assets/93736051/d9243677-297b-42af-9180-282bcef473b9)
+
